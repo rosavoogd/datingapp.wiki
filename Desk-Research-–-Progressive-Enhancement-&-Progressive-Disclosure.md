@@ -1,4 +1,4 @@
-# Desk Research – Progressive Enhancement
+# Progressive Enhancement
 
 ## Progressive Enhancement: What It Is, And How To Use It?
 
@@ -55,4 +55,8 @@ Consider loading initial content from HTML to provide better UX rather than comp
 PE focuses on a strong foundation for your project. And helps you in the long run. It makes sure your user is able to experience at least basic functionality in the worst case also. 
 
 > Dubey, P. (2018, 26 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+
+
+# Progressive Disclosure
+
 
