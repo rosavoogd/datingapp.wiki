@@ -1,4 +1,22 @@
-Welcome to my datingapp wiki for Project Tech!
+# Welcome to my datingapp wiki for Project Tech!
 
-On the right you will find every exercise I made.
+##  Frontend
+
+* [Desk Research - Progressive Enhancement](https://github.com/rosavoogd/datingapp/wiki/Desk-Research-%E2%80%93-Progressive-Enhancement)
+
+* [Chapter 13: JavaScript And The Browser: Notes](https://github.com/rosavoogd/datingapp/wiki/Chapter-13:-JavaScript-And-The-Browser:-Notes)
+
+* [Chapter 14: The DOM](https://github.com/rosavoogd/datingapp/wiki/Chapter-14:-The-DOM)
+
+* [Elements by tag name opdracht](https://github.com/rosavoogd/datingapp/wiki/Elements-by-tag-name-opdracht)
+
+* [Codeplan](https://github.com/rosavoogd/datingapp/wiki/Codeplan)
+
+##  Project Tech
+
+* [Style Guide](https://github.com/rosavoogd/datingapp/wiki/Style-Guide-&-Benchmark)
+
+##  Backend
+
+
 
