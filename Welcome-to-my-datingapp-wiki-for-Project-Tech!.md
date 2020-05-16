@@ -1,4 +1,3 @@
-# Welcome to my datingapp wiki for Project Tech!
 
 ##  Frontend
 
