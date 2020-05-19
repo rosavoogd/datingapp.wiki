@@ -15,6 +15,8 @@
 
 * [Style Guide](https://github.com/rosavoogd/datingapp/wiki/Style-Guide-&-Benchmark)
 
+* [Desk Research - Linting](https://github.com/rosavoogd/datingapp/wiki/Desk-Research----Linting)
+
 ##  Backend
 
 
