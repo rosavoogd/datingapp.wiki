@@ -17,6 +17,8 @@
 
 * [Desk Research - Linting](https://github.com/rosavoogd/datingapp/wiki/Desk-Research----Linting)
 
+* [Requirement List](https://github.com/rosavoogd/datingapp/wiki/Requirement-List)
+
 ##  Backend
 
 
