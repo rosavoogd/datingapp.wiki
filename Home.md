@@ -18,6 +18,8 @@
 
 * [Requirement List](https://github.com/rosavoogd/datingapp/wiki/Requirement-List)
 
+* [Desk Research - Extensions](https://github.com/rosavoogd/datingapp/wiki/Desk-research-%E2%80%93-Extensions)
+
 ##  Backend
 
 
