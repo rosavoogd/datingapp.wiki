@@ -10,6 +10,8 @@
 
 * [Codeplan](https://github.com/rosavoogd/datingapp/wiki/Codeplan)
 
+* [Higher-order Functions](https://github.com/rosavoogd/datingapp/wiki/Higher-order-Functions-Research)
+
 ##  Project Tech
 
 * [Style Guide](https://github.com/rosavoogd/datingapp/wiki/Style-Guide-&-Benchmark)
