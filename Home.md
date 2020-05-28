@@ -12,6 +12,8 @@
 
 * [Higher-order Functions](https://github.com/rosavoogd/datingapp/wiki/Higher-order-Functions-Research)
 
+* [Looping Research](https://github.com/rosavoogd/datingapp/wiki/Looping-research)
+
 ##  Project Tech
 
 * [Style Guide](https://github.com/rosavoogd/datingapp/wiki/Style-Guide-&-Benchmark)
