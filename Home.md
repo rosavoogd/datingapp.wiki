@@ -24,5 +24,7 @@
 
 ##  Backend
 
+* [Desk Research - Linting](https://github.com/rosavoogd/datingapp/wiki/Desk-Research----Linting)
+
 
 
