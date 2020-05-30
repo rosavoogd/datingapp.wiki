@@ -1,36 +1,38 @@
-##  Frontend
+![petconnectlogo](https://user-images.githubusercontent.com/60507750/83246758-e19a9680-a1a2-11ea-9701-b8fb969637a3.png)
 
-* [Desk Research - Progressive Enhancement & Progressive Disclosure](https://github.com/rosavoogd/datingapp/wiki/Desk-Research-%E2%80%93-Progressive-Enhancement-&-Progressive-Disclosure)
+# Welcome to my wiki for Project Tech! 
 
-* [Chapter 13: JavaScript And The Browser: Notes](https://github.com/rosavoogd/datingapp/wiki/Chapter-13:-JavaScript-And-The-Browser:-Notes)
+## Job Story 
 
-* [Chapter 14: The DOM](https://github.com/rosavoogd/datingapp/wiki/Chapter-14:-The-DOM)
+When I’m feeling alone and am looking for a new pet to keep me company, I want to be able to filter the pets based on their needs, So I can decide if I am capable to provide the pet with everything it will need to live a happy life.
 
-* [Elements by tag name opdracht](https://github.com/rosavoogd/datingapp/wiki/Elements-by-tag-name-opdracht)
+## Application
 
-* [Codeplan](https://github.com/rosavoogd/datingapp/wiki/Codeplan)
+## Database 
 
-* [Higher-order Functions](https://github.com/rosavoogd/datingapp/wiki/Higher-order-Functions-Research)
+## Installing
 
-* [Looping Research](https://github.com/rosavoogd/datingapp/wiki/Looping-research)
+For this project I am using node.js and npm 
+You will need to install these with the code below after cloning this project 
 
-##  Project Tech
+```
+npm install 
+```
 
-* [Job Story](https://github.com/rosavoogd/datingapp/wiki/Job-Story)
+### Dependencies 
 
-* [Style Guide](https://github.com/rosavoogd/datingapp/wiki/Style-Guide-&-Benchmark)
+* body-parser
+* ejs
+* expess
+* express-session
+* slug
+* mongoDB
 
-* [Desk Research - Linting](https://github.com/rosavoogd/datingapp/wiki/Desk-Research----Linting)
+### DevDependensies 
 
-* [Requirement List](https://github.com/rosavoogd/datingapp/wiki/Requirement-List)
-
-* [Desk Research - Extensions](https://github.com/rosavoogd/datingapp/wiki/Desk-research-%E2%80%93-Extensions)
-
-* [Wireflow](https://github.com/rosavoogd/datingapp/wiki/Wireflow)
-
-##  Backend
-
-* [Desk Research - Linting](https://github.com/rosavoogd/datingapp/wiki/Desk-Research----Linting)
+* nodemon 
+* eslint
 
 
+https://rosavoogd.github.io/datingapp/
 
