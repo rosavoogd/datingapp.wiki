@@ -26,6 +26,8 @@
 
 * [Desk Research - Extensions](https://github.com/rosavoogd/datingapp/wiki/Desk-research-%E2%80%93-Extensions)
 
+* [Wireflow](https://github.com/rosavoogd/datingapp/wiki/Wireflow)
+
 ##  Backend
 
 * [Desk Research - Linting](https://github.com/rosavoogd/datingapp/wiki/Desk-Research----Linting)
