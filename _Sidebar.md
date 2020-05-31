@@ -26,6 +26,8 @@
 
 * [Desk Research - Extensions](https://github.com/rosavoogd/datingapp/wiki/Desk-research-%E2%80%93-Extensions)
 
+* [Sketches](https://github.com/rosavoogd/datingapp/wiki/Sketches)
+
 * [Wireframes & Wireflow](https://github.com/rosavoogd/datingapp/wiki/Wireframes-&-Wireflow)
 
 ##  Backend
