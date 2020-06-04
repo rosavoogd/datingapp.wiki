@@ -30,6 +30,8 @@
 
 * [Wireframes & Wireflow](https://github.com/rosavoogd/datingapp/wiki/Wireframes-&-Wireflow)
 
+* [Github Pages](https://github.com/rosavoogd/datingapp/wiki/GitHub-Pages)
+
 ##  Backend
 
 * [Desk Research - Linting](https://github.com/rosavoogd/datingapp/wiki/Desk-Research----Linting)
