@@ -16,21 +16,22 @@
 
 ##  Project Tech
 
+* [Style Guide & Benchmark creation](https://github.com/rosavoogd/datingapp/wiki/Style-Guide-&-Benchmark)
+
 * [Job Story](https://github.com/rosavoogd/datingapp/wiki/Job-Story)
-
-* [Style Guide](https://github.com/rosavoogd/datingapp/wiki/Style-Guide-&-Benchmark)
-
-* [Desk Research - Linting](https://github.com/rosavoogd/datingapp/wiki/Desk-Research----Linting)
-
-* [Requirement List](https://github.com/rosavoogd/datingapp/wiki/Requirement-List)
-
-* [Desk Research - Extensions](https://github.com/rosavoogd/datingapp/wiki/Desk-research-%E2%80%93-Extensions)
 
 * [Sketches](https://github.com/rosavoogd/datingapp/wiki/Sketches)
 
 * [Wireframes & Wireflow](https://github.com/rosavoogd/datingapp/wiki/Wireframes-&-Wireflow)
 
 * [Github Pages](https://github.com/rosavoogd/datingapp/wiki/GitHub-Pages)
+
+* [Desk Research - Extensions](https://github.com/rosavoogd/datingapp/wiki/Desk-research-%E2%80%93-Extensions)
+
+* [Desk Research - Linting](https://github.com/rosavoogd/datingapp/wiki/Desk-Research----Linting)
+
+* [Requirement List](https://github.com/rosavoogd/datingapp/wiki/Requirement-List)
+
 
 ##  Backend
 
