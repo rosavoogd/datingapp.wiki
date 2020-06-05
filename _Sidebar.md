@@ -14,6 +14,8 @@
 
 * [Looping Research](https://github.com/rosavoogd/datingapp/wiki/Looping-research)
 
+* [Closures Research](https://github.com/rosavoogd/datingapp/wiki/Closures-Research)
+
 ##  Project Tech
 
 * [Style Guide & Benchmark creation](https://github.com/rosavoogd/datingapp/wiki/Style-Guide-&-Benchmark)
