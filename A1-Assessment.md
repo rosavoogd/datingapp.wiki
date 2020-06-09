@@ -83,6 +83,43 @@ If you reassign ‘me’ with something else like Batman, it will take Batman. I
 
 # Hoisting
 
+In JavaScript hoisting is the act where declarations are moved to the beginning of a scope. This means that you can use a function or variable before they are declared. You can declare it after it is used. 
+
+For variables:
+```js
+example = 1
+var = example;
+```
+is seen as
+```js
+var = example
+example = 1;
+```
+For functions:
+```js
+hoist();
+
+function hoist(){
+console.log(“example”);
+}
+```
+
+is seen as
+
+```js
+function hoist(){
+console.log(“example”);
+}
+
+hoist();
+```
+
+This is a term I find very logical and have no problems understanding. 
+It means that you can also declare a function or variable after calling it as well as the normal/default way before calling it.  
+
+> Hoisting. (2019, 23 maart). Geraadpleegd op 5 juni 2020, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+
+
 # Progressive Enhancement
 
 ## What is Progressive Enhancement, and how do you use it?
