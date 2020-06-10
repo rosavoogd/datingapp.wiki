@@ -26,6 +26,111 @@ Global variables can be used by all of your code and be used by other functions.
 
 # Context
 
+## Context - .this
+
+_.this()_ is a JavaScript keyword that refers to the object it belongs to. And in strict mode can 
+be any value.
+
+Window is a global object in the browser, so when you type _this_ in the console it returns the window object as seen below. 
+
+![this](https://user-images.githubusercontent.com/60507750/84307105-b62d8980-ab5c-11ea-89a7-584d050b3c7e.png)
+
+_this_ has different values depending on where it is used:
+
+* In a method, _this_ refers to the owner object.
+* Alone, _this_ refers to the global object.
+* In a function, _this_ refers to the global object.
+* In a function, in strict mode, _this_ is undefined.
+* In an event, _this_ refers to the element that received the event.
+* Methods like call(), and apply() can refer _this_ to any object.
+
+### _this_ in a method
+
+In an object method, _this_ refers to the method owner. 
+```js
+var person = {
+  firstName: "Rosa",
+  lastName : "Voogd",
+  fullName : function() {
+    return this.firstName + " " + this.lastName;
+  }
+};
+```
+
+In this example, _this_ represents the person object. The person object owns the fullName method. 
+Rosa Voogd is returned. 
+
+### _this_ alone
+
+When used alone, the owner is the global object, here _this_ refers to the global object.
+The global object is [object Window] in a browser window. 
+
+```js
+var x = this;
+```
+
+So _this_ refers to the window object : [object Window]
+
+### _this_ in a function 
+
+The owner of the function is the default binding for _this_. 
+```js
+function myFunction() {
+  return this;
+}
+```
+_this_ represents the object that owns myFunction, _this_ refers to the global object: 
+[object Window] 
+
+When you use strict mode, JavaScript does not allow default binding.
+```js
+"use strict";
+function myFunction() {
+  return this;
+}
+```
+If you use _this_ in a function while in strict mode, you will get undefined back: undefined 
+
+
+### _this_ in event handlers
+
+In HTML event handlers, _this_ refers to the HTML element that received the event. 
+```js
+<button onclick="this.style.display='none'">
+  Click to Remove Me!
+</button>
+```
+When clicking on the button it will remove it. 
+
+### Object method binding
+
+In the examples above, _this_ is the person object that owns the myFunction method 
+(owner of the funciton) 
+
+```js
+var person = {
+  firstName  : "John",
+  lastName   : "Doe",
+  id         : 5566,
+  myFunction : function() {
+    return this;
+  }
+};
+```
+[object object]
+```js
+var person = {
+  firstName: "John",
+  lastName : "Doe",
+  id       : 5566,
+  fullName : function() {
+    return this.firstName + " " + this.lastName;
+  }
+};
+```
+this.firstName means the firstName property of _this_ (person) object.
+
+
 # Closure
 
 A closure is a JavaScript feature where an **inner function** has access to **outer function** variables. A closure has access to its own scope, to outer function variables and global variables. 
