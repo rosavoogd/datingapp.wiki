@@ -130,6 +130,11 @@ var person = {
 ```
 this.firstName means the firstName property of _this_ (person) object.
 
+>Gupta, D. (2019, 6 januari). Understanding Javascript ‘this’ keyword (Context). Geraadpleegd op 10 juni 2020, van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
+
+>This. (2020, 2 juni). Geraadpleegd op 10 juni 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+
+>JavaScript this. (z.d.). Geraadpleegd op 10 juni 2020, van https://www.w3schools.com/js/js_this.asp
 
 # Closure
 
