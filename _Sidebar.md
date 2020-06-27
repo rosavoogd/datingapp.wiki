@@ -41,3 +41,5 @@
 
 * [Desk Research - Linting](https://github.com/rosavoogd/datingapp/wiki/Desk-Research----Linting)
 
+* [Heroku Deployment](https://github.com/rosavoogd/datingapp/wiki/Heroku-Deployment)
+
